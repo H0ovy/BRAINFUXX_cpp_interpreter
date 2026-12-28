@@ -1,0 +1,6 @@
+build/
+build-*/
+CMakeUserPresets.json
+.vscode/
+.clang-format
+*.exe
